@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work - Vanta Creative</title>
+
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="work-page">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">Vanta</a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="ri-menu-line"></i>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html" class="active">Work</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="contact.html" class="btn btn-primary mobile-cta">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= WORK HERO ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Our Work</p>
+        <h1 class="section-title">A portfolio of modern digital experiences.</h1>
+        <p class="section-subtitle">
+          Explore selected projects across branding, web design, and content systems.
+        </p>
+      </div>
+
+      <div class="work-filters reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="social">Social</button>
+      </div>
+
+      <div class="work-grid" id="work-grid"></div>
+
+      <div class="case-study" style="margin-top: 90px;">
+        <div class="case-visual reveal-up">
+          <div>
+            <span class="work-tag">How we think</span>
+            <h3>Every project is built around a sharper buying story.</h3>
+          </div>
+        </div>
+
+        <div class="case-copy reveal-up">
+          <span class="card-kicker">Portfolio approach</span>
+          <h2>We design the things your client sees before they decide if you are credible.</h2>
+          <p>That means your homepage, service pages, launch assets, brand visuals, social posts, and campaign pages should all feel like one confident company. The work below is structured to help a buyer imagine their own brand at a higher level.</p>
+
+          <div class="metric-grid">
+            <div class="metric-tile"><strong data-count="6" data-suffix="">0</strong><span>Disciplines connected per project</span></div>
+            <div class="metric-tile"><strong data-count="2" data-suffix="x">0x</strong><span>More reuse from modular sections</span></div>
+            <div class="metric-tile"><strong data-count="30" data-suffix="%">0%</strong><span>Typical creative production saved</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header reveal-up" style="margin-top: 90px;">
+        <p class="section-label">Project Anatomy</p>
+        <h2 class="section-title">What clients actually receive inside a premium project.</h2>
+      </div>
+
+      <div class="offer-grid">
+        <article class="offer-card reveal-up">
+          <i class="ri-message-3-line"></i>
+          <h3>Positioning Story</h3>
+          <p>The simple explanation of why the company matters, who it serves, and why a buyer should trust it now.</p>
+        </article>
+        <article class="offer-card reveal-up">
+          <i class="ri-artboard-2-line"></i>
+          <h3>Visual System</h3>
+          <p>Typography, colors, image direction, cards, buttons, section styles, and reusable layouts that feel consistent.</p>
+        </article>
+        <article class="offer-card reveal-up">
+          <i class="ri-cursor-line"></i>
+          <h3>Conversion Flow</h3>
+          <p>Clear page order, persuasive proof, useful CTAs, frictionless contact points, and a reason to take action.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container reveal-up">
+      <div class="footer-left">
+        <h3>Vanta Creative</h3>
+        <p>Designing bold digital experiences for modern brands.</p>
+      </div>
+
+      <div class="footer-right">
+        <ul>
+          <li><a href="#"><i class="ri-instagram-line"></i> Instagram</a></li>
+          <li><a href="#"><i class="ri-linkedin-box-line"></i> LinkedIn</a></li>
+          <li><a href="#"><i class="ri-twitter-x-line"></i> Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="data/projects.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,610 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Vanta Creative - Digital Agency</title>
+
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <!-- ================= FLOATING LOGO ================= -->
+  <div class="floating-logo-pill">
+    <span>Vanta</span>
+  </div>
+
+  <!-- ================= FLOATING RIGHT UI ================= -->
+  <div class="floating-ui">
+    <button class="floating-query-pill" id="open-form">
+      Submit Your Query
+    </button>
+
+    <a href="https://wa.me/919999999999" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+      <i class="ri-whatsapp-line"></i>
+    </a>
+  </div>
+
+  <!-- ================= CONTACT POPUP ================= -->
+  <div class="contact-popup" id="contact-popup">
+    <div class="popup-content">
+
+      <button class="close-popup" id="close-form" aria-label="Close popup">x</button>
+
+      <h3>Start a Project</h3>
+
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Company / Brand">
+        <select aria-label="Project budget">
+          <option>Project Budget</option>
+          <option>Rs. 75K - Rs. 1.5L</option>
+          <option>Rs. 1.5L - Rs. 4L</option>
+          <option>Rs. 4L+</option>
+        </select>
+        <textarea placeholder="Tell us about your project" rows="5"></textarea>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+
+      <div class="logo">
+        <a href="index.html">Vanta</a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="ri-menu-line"></i>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="contact.html" class="btn btn-primary mobile-cta">Let's Talk</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero-container">
+
+      <div class="hero-content reveal-up">
+        <p class="section-label">Creative Digital Agency</p>
+
+        <h1>
+          We build digital systems that turn attention into growth.
+        </h1>
+
+        <p>
+          Strategy, design, content, and development for modern brands that want stronger positioning, better customer attraction, and premium digital presence.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="work.html" class="btn btn-primary">View Work</a>
+          <a href="contact.html" class="btn btn-outline">Let's Talk</a>
+        </div>
+      </div>
+
+      <div class="hero-side">
+  <div class="hero-visual graph-visual reveal-up reveal-delay-1">
+    <div class="graph-card">
+      <div class="graph-card-top">
+        <p class="graph-label">Growth Overview</p>
+        <h3>Performance Snapshot</h3>
+      </div>
+
+      <div class="graph-metrics">
+        <div class="graph-metric">
+          <span>Reach</span>
+          <strong>3.5M+</strong>
+        </div>
+        <div class="graph-metric">
+          <span>Retention</span>
+          <strong>95%</strong>
+        </div>
+        <div class="graph-metric">
+          <span>Projects</span>
+          <strong>120+</strong>
+        </div>
+      </div>
+
+      <div class="graph-chart-wrap">
+        <canvas id="heroGraph"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ================= PROOF BAR ================= -->
+  <section class="section premium-band">
+    <div class="container">
+      <div class="proof-grid">
+        <article class="proof-card featured reveal-up">
+          <span class="proof-kicker">Why clients choose us</span>
+          <strong>Premium execution without agency bloat.</strong>
+          <p>Senior strategy, design, content, and front-end delivery connected in one fast-moving studio system.</p>
+        </article>
+
+        <article class="proof-card reveal-up">
+          <span class="proof-kicker">Launch speed</span>
+          <strong data-count="21" data-suffix=" days">0 days</strong>
+          <p>Average timeline for a focused brand and website sprint.</p>
+        </article>
+
+        <article class="proof-card reveal-up">
+          <span class="proof-kicker">Client confidence</span>
+          <strong data-count="92" data-suffix="%">0%</strong>
+          <p>Projects approved within two strategic design rounds.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CLIENT STRIP ================= -->
+  <section class="section section-clients">
+    <div class="container">
+
+      <div class="section-header reveal-up">
+        <p class="section-label">Trusted By</p>
+        <h2 class="section-title">Built for brands that want stronger digital presence.</h2>
+      </div>
+
+      <div class="clients-row reveal-up">
+        <span>Nova Studio</span>
+        <span>Arlo Fashion</span>
+        <span>Brewform</span>
+        <span>Luma Labs</span>
+        <span>Urban Vault</span>
+        <span>Northlane</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="section section-services">
+    <div class="container">
+
+      <div class="section-header reveal-up">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">Creative and growth-focused services under one system.</h2>
+
+        <p class="section-subtitle">
+          We help brands build clarity, attract attention, and grow with modern design-led execution.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal-up">
+          <h3>Branding</h3>
+          <p>Distinctive identity and visual positioning that helps brands stand out.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <h3>Website Design</h3>
+          <p>Premium, conversion-focused websites with strong UX and visual clarity.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <h3>Development</h3>
+          <p>Fast, scalable front-end systems built for flexibility and future growth.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <h3>Social Media</h3>
+          <p>Content systems designed to grow visibility and build consistent presence.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <h3>Performance Marketing</h3>
+          <p>Campaigns focused on customer acquisition and measurable results.</p>
+        </div>
+
+        <div class="service-card reveal-up">
+          <h3>Video Content</h3>
+          <p>Short-form and promotional content that drives engagement and clarity.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SIGNATURE OFFERS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Agency System</p>
+        <h2 class="section-title">Everything a serious brand needs before it spends on attention.</h2>
+        <p class="section-subtitle">We connect positioning, visuals, pages, content, and campaign assets so the brand feels expensive everywhere a buyer meets it.</p>
+      </div>
+
+      <div class="offer-grid">
+        <article class="offer-card reveal-up">
+          <i class="ri-compass-3-line"></i>
+          <h3>Brand Authority Sprint</h3>
+          <p>For founders and teams who need sharper positioning, a premium visual language, and a launch-ready identity.</p>
+          <ul class="offer-list">
+            <li>Messaging and market angle</li>
+            <li>Logo direction and design system</li>
+            <li>Pitch deck and social kit</li>
+          </ul>
+        </article>
+
+        <article class="offer-card reveal-up">
+          <i class="ri-window-line"></i>
+          <h3>Conversion Website Build</h3>
+          <p>For businesses that need a front-end website that builds trust, explains value, and drives enquiries.</p>
+          <ul class="offer-list">
+            <li>Page strategy and wireframes</li>
+            <li>Responsive UI design</li>
+            <li>Front-end development and launch</li>
+          </ul>
+        </article>
+
+        <article class="offer-card reveal-up">
+          <i class="ri-rocket-line"></i>
+          <h3>Growth Content Engine</h3>
+          <p>For brands that want campaign visuals, social systems, short-form concepts, and consistent creative output.</p>
+          <ul class="offer-list">
+            <li>Monthly content themes</li>
+            <li>Ad and launch creatives</li>
+            <li>Performance review dashboard</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED WORK ================= -->
+  <section class="section section-work">
+    <div class="container">
+
+      <div class="section-header reveal-up">
+        <p class="section-label">Selected Work</p>
+        <h2 class="section-title">Projects designed to look sharp and perform harder.</h2>
+      </div>
+
+      <div class="work-grid">
+
+        <div class="work-card reveal-up">
+          <img src="assets/images/project1.png" alt="Project">
+
+          <div class="work-overlay">
+            <div class="overlay-content">
+              <span class="work-tag">Branding</span>
+              <h3>Nova Studio</h3>
+              <p>Identity & Website</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card reveal-up">
+          <img src="assets/images/project2.png" alt="Project">
+
+          <div class="work-overlay">
+            <div class="overlay-content">
+              <span class="work-tag">Web</span>
+              <h3>Arlo Fashion</h3>
+              <p>Campaign Design</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-card reveal-up">
+          <img src="assets/images/project3.png" alt="Project">
+
+          <div class="work-overlay">
+            <div class="overlay-content">
+              <span class="work-tag">Social</span>
+              <h3>Brewform Cafe</h3>
+              <p>Identity & Social</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section-cta-small reveal-up">
+        <a href="work.html" class="btn btn-outline">Explore All Work</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CASE STUDY ================= -->
+  <section class="section premium-band">
+    <div class="container case-study">
+      <div class="case-visual reveal-up">
+        <div>
+          <span class="work-tag">Featured Case</span>
+          <h3>Arlo Fashion Launch</h3>
+        </div>
+      </div>
+
+      <div class="case-copy reveal-up">
+        <span class="card-kicker">From quiet product drop to campaign moment</span>
+        <h2>A sharper launch page, campaign art direction, and content system built around one clear buying story.</h2>
+        <p>We rebuilt the launch narrative, designed a high-trust product page, and created the visual toolkit for ads, email, and social rollout. The result felt more premium, reduced confusion, and gave the client a repeatable launch format.</p>
+
+        <div class="metric-grid">
+          <div class="metric-tile">
+            <strong data-count="9" data-suffix=".8%">0%</strong>
+            <span>Landing page conversion</span>
+          </div>
+          <div class="metric-tile">
+            <strong data-count="41" data-suffix="%">0%</strong>
+            <span>Lower acquisition cost</span>
+          </div>
+          <div class="metric-tile">
+            <strong data-count="18" data-suffix=" days">0 days</strong>
+            <span>Strategy to launch</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECT PLANNER ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Imagine Your Brand</p>
+        <h2 class="section-title">See what we would build around your company before the first call.</h2>
+        <p class="section-subtitle">Choose a business type and goal. The plan updates like a mini strategy preview, so a client can picture the agency working on their own brand.</p>
+      </div>
+
+      <div class="planner-shell reveal-up">
+        <div class="planner-controls">
+          <label>
+            Business type
+            <select id="planner-industry">
+              <option value="fashion">Fashion / Lifestyle</option>
+              <option value="saas">SaaS / Tech</option>
+              <option value="realestate">Real Estate</option>
+              <option value="clinic">Clinic / Wellness</option>
+            </select>
+          </label>
+
+          <label>
+            Main goal
+            <select id="planner-goal">
+              <option value="authority">Look premium and trusted</option>
+              <option value="leads">Generate better leads</option>
+              <option value="launch">Launch a new offer</option>
+            </select>
+          </label>
+
+          <label>
+            Timeline
+            <select id="planner-speed">
+              <option value="focused">Focused sprint</option>
+              <option value="standard">Standard build</option>
+              <option value="partner">Monthly partner</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="planner-preview">
+          <div class="planner-topline">
+            <span class="card-kicker" id="planner-label">Premium launch system</span>
+            <strong id="planner-budget">Rs. 1.5L+</strong>
+          </div>
+          <h3 id="planner-title">A campaign-ready fashion brand with a conversion website.</h3>
+          <p id="planner-copy">We would shape the offer story, design a premium visual system, build product-led landing pages, and prepare social launch assets that make the collection feel desirable.</p>
+
+          <div class="planner-deliverables" id="planner-deliverables">
+            <span>Brand direction</span>
+            <span>Conversion homepage</span>
+            <span>Launch content kit</span>
+            <span>Campaign visuals</span>
+          </div>
+
+          <a href="contact.html" class="btn btn-primary">Build My Strategy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESULTS ================= -->
+  <section class="section section-results">
+    <div class="container">
+
+      <div class="section-header reveal-up">
+        <p class="section-label">Results</p>
+        <h2 class="section-title">Creative systems backed by measurable impact.</h2>
+      </div>
+
+      <div class="process-grid">
+
+        <div class="process-step reveal-up">
+          <h3 data-count="743" data-suffix="K+">0K+</h3>
+          <p>Reach generated in 30 days.</p>
+        </div>
+
+        <div class="process-step reveal-up">
+          <h3 data-count="240" data-suffix="%">0%</h3>
+          <p>Lead growth through digital strategy.</p>
+        </div>
+
+        <div class="process-step reveal-up">
+          <h3 data-count="3" data-suffix="M+">0M+</h3>
+          <p>Monthly views across platforms.</p>
+        </div>
+
+        <div class="process-step reveal-up">
+          <h3>End-to-End</h3>
+          <p>Complete digital growth system.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Process</p>
+        <h2 class="section-title">A senior workflow that protects quality, speed, and your budget.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-step reveal-up">
+          <h3>Diagnose</h3>
+          <p>We audit your offer, audience, existing assets, and conversion gaps before touching visuals.</p>
+        </article>
+        <article class="timeline-step reveal-up">
+          <h3>Design</h3>
+          <p>We build the creative direction, page structure, content hierarchy, and interaction system.</p>
+        </article>
+        <article class="timeline-step reveal-up">
+          <h3>Develop</h3>
+          <p>We turn the approved direction into a fast, responsive front-end experience.</p>
+        </article>
+        <article class="timeline-step reveal-up">
+          <h3>Optimize</h3>
+          <p>We refine launch details, hand over assets, and give you next-step growth recommendations.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section premium-band">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Client Notes</p>
+        <h2 class="section-title">Built for founders who want taste, clarity, and commercial thinking in one place.</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal-up">
+          <p>"Vanta made our offer look as premium as the product actually is. The site finally explains us in seconds."</p>
+          <div class="testimonial-person">
+            <div><strong>Mira Shah</strong><span>Founder, Arlo Fashion</span></div>
+            <i class="ri-double-quotes-r"></i>
+          </div>
+        </article>
+        <article class="testimonial-card reveal-up">
+          <p>"They brought strategy into every design decision. We did not just get pages, we got a better sales story."</p>
+          <div class="testimonial-person">
+            <div><strong>Rohan Mehta</strong><span>Director, Urban Vault</span></div>
+            <i class="ri-double-quotes-r"></i>
+          </div>
+        </article>
+        <article class="testimonial-card reveal-up">
+          <p>"The creative system saved our team weeks. Ads, landing page, and social finally looked connected."</p>
+          <div class="testimonial-person">
+            <div><strong>Anika Rao</strong><span>Growth Lead, Luma Labs</span></div>
+            <i class="ri-double-quotes-r"></i>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BUYER CONFIDENCE ================= -->
+  <section class="section">
+    <div class="container split-section">
+      <div class="studio-note reveal-up">
+        <p class="section-label">Before You Pay</p>
+        <h2>What makes the project feel worth the investment?</h2>
+        <p style="margin-top: 16px;">A premium agency site should answer the silent client question: "Will this team understand my business and make me look more valuable?" These safeguards make the answer feel obvious.</p>
+      </div>
+
+      <div class="capability-stack">
+        <article class="capability-row reveal-up">
+          <i class="ri-file-search-line"></i>
+          <div>
+            <h3>Discovery before design</h3>
+            <p>We clarify your offer, audience, current objections, competitors, and sales path before designing the first screen.</p>
+          </div>
+        </article>
+        <article class="capability-row reveal-up">
+          <i class="ri-stack-line"></i>
+          <div>
+            <h3>Reusable premium sections</h3>
+            <p>Your site is built from polished sections that can support future services, campaigns, landing pages, and case studies.</p>
+          </div>
+        </article>
+        <article class="capability-row reveal-up">
+          <i class="ri-shield-check-line"></i>
+          <div>
+            <h3>Launch quality checklist</h3>
+            <p>We review mobile fit, form flow, page speed basics, copy clarity, visual consistency, and conversion prompts before handoff.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section section-cta">
+    <div class="container cta-container reveal-up">
+      <h2>Let's build a brand people remember.</h2>
+      <a href="contact.html" class="btn btn-primary">Start a Project</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-container reveal-up">
+
+      <div class="footer-left">
+        <h3>Vanta Creative</h3>
+        <p>Designing bold digital experiences for modern brands.</p>
+      </div>
+
+      <div class="footer-right">
+        <ul>
+          <li><a href="#"><i class="ri-instagram-line"></i></a></li>
+          <li><a href="#"><i class="ri-linkedin-box-line"></i></a></li>
+          <li><a href="#"><i class="ri-twitter-x-line"></i></a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- JS -->
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
+
+

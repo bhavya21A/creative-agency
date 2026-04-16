@@ -1,0 +1,374 @@
+/* ================= LARGE TABLETS ================= */
+@media (max-width: 1100px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero-side {
+    justify-content: flex-start;
+  }
+
+  .hero-visual {
+    max-width: 100%;
+    min-height: 360px;
+    justify-content: flex-start;
+  }
+
+  .hero-stats {
+    max-width: 320px;
+  }
+
+  .clients-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .work-grid,
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .proof-grid,
+  .offer-grid,
+  .timeline,
+  .testimonial-grid,
+  .package-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .case-study,
+  .split-section,
+  .contact-grid,
+  .planner-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= TABLETS ================= */
+@media (max-width: 900px) {
+  .section {
+    padding: 90px 0;
+  }
+
+  .section-header {
+    margin-bottom: 42px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 28px 0 32px;
+  }
+
+  .hero-content h1 {
+    font-size: 3.6rem;
+    max-width: 100%;
+  }
+
+  .hero-content p:not(.section-label) {
+    max-width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 320px;
+  }
+
+  .hero-glow-1 {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-glow-2 {
+    width: 130px;
+    height: 130px;
+  }
+
+  .clients-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cta-container {
+    padding: 56px 24px;
+  }
+
+  .cta-container h2 {
+    max-width: 620px;
+  }
+
+  .case-copy h2 {
+    font-size: 2.1rem;
+  }
+
+  .planner-preview h3 {
+    font-size: 2rem;
+  }
+
+  .case-visual {
+    min-height: 360px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 700px) {
+  .container {
+    width: min(92%, 100%);
+  }
+
+  .section {
+    padding: 78px 0;
+  }
+
+  .section-header {
+    margin-bottom: 34px;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .hero {
+    padding: 24px 0 28px;
+  }
+
+  .hero-container {
+    gap: 26px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+    line-height: 1;
+    margin-bottom: 14px;
+  }
+
+  .hero-content p:not(.section-label) {
+    font-size: 0.96rem;
+    margin-bottom: 18px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-side {
+    justify-content: flex-start;
+  }
+
+  .hero-visual {
+    min-height: 280px;
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+
+  .hero-visual::after {
+    background-size: 20px 20px;
+  }
+
+  .hero-stats {
+    max-width: 100%;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .stat-card {
+    width: 100%;
+  }
+
+  .clients-row,
+  .work-grid,
+  .services-grid,
+  .process-grid,
+  .proof-grid,
+  .offer-grid,
+  .timeline,
+  .testimonial-grid,
+  .package-grid,
+  .metric-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .clients-row span {
+    min-height: 68px;
+  }
+
+  .work-card img {
+    height: 300px;
+  }
+
+  .service-card,
+  .process-step {
+    padding: 24px 20px;
+  }
+
+  .section-cta-small {
+    margin-top: 26px;
+  }
+
+  .cta-container {
+    padding: 42px 18px;
+    border-radius: 24px;
+  }
+
+  .cta-container h2 {
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+  }
+
+  .footer {
+    padding: 50px 0 30px;
+  }
+
+  .footer-container {
+    gap: 18px;
+  }
+
+  .footer-right ul {
+    gap: 16px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .proof-card,
+  .offer-card,
+  .timeline-step,
+  .testimonial-card,
+  .package-card,
+  .contact-form-panel,
+  .studio-note,
+  .case-copy {
+    padding: 22px;
+  }
+
+  .case-copy h2 {
+    font-size: 1.8rem;
+  }
+
+  .case-visual {
+    min-height: 300px;
+  }
+
+  .planner-shell,
+  .planner-preview {
+    padding: 20px;
+  }
+
+  .planner-topline {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .planner-preview h3 {
+    font-size: 1.7rem;
+  }
+
+  .page-hero {
+    padding-top: 78px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+  .section {
+    padding: 68px 0;
+  }
+
+  .logo a {
+    font-size: 1.15rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.35rem;
+  }
+
+  .hero-content p:not(.section-label) {
+    font-size: 0.93rem;
+  }
+
+  .hero-visual {
+    min-height: 240px;
+  }
+
+  .hero-glow-1 {
+    width: 130px;
+    height: 130px;
+    top: 20px;
+    right: 10px;
+  }
+
+  .hero-glow-2 {
+    width: 110px;
+    height: 110px;
+    bottom: 24px;
+    left: 0;
+  }
+
+  .stat-card {
+    padding: 14px 16px;
+  }
+
+  .stat-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .stat-card p {
+    font-size: 0.84rem;
+  }
+
+  .clients-row span {
+    min-height: 62px;
+    font-size: 0.92rem;
+  }
+
+  .work-card img {
+    height: 260px;
+  }
+
+  .footer-right a {
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 1100px) {
+  .graph-visual {
+    max-width: 100%;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .graph-card {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .graph-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .graph-chart-wrap {
+    height: 200px;
+  }
+}
